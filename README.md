@@ -13,7 +13,7 @@ A command-line interface (CLI) program for managing daily tasks efficiently.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/AserAmr110/Task-Tracker.git
+   git clone https://github.com/AserAmr110/Task-Tracker
    ```
 
 2. Navigate to the project directory:
