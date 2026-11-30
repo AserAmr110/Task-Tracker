@@ -1,0 +1,6 @@
+{
+  "type" : "module",
+  "dependencies": {
+    "yargs": "^18.2.0"
+  }
+}
